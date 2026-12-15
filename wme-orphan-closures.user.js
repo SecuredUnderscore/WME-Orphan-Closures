@@ -11,6 +11,8 @@
 // @grant        none
 // @run-at       document-idle
 // @license      MIT
+// @downloadURL  https://update.greasyfork.org/scripts/610945/WME%20Orphan%20Closures.user.js
+// @updateURL    https://update.greasyfork.org/scripts/610945/WME%20Orphan%20Closures.meta.js
 // ==/UserScript==
 
 /*
